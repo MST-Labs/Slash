@@ -1,0 +1,21 @@
+name: Slash offline verification
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Verify source hashes
+        run: python -B install.py check-source
+      - name: Run offline tests
+        run: python -B -m unittest discover -s tests -v

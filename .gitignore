@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.log
+.env
+.env.*
+.claude/
+installation.json
+manifest.json
+lookup.json
+*.pending
+*.tmp
+*.zip
+install-receipt/
+private/

@@ -1,0 +1,13 @@
+ECC 2.2.3 by Affaan Mustafa (MIT). Commit 2cf567c031dc11b42375b90924b6bbeed6bed43e.
+https://github.com/affaan-m/ECC
+This collection adds Slash metadata, matching and manual procedures. Source references
+remain inert UTF-8 data with normalized newlines. The upstream copyright and licenses
+apply to the included materials. Refer to each entry for its source and license.
+
+Context and Decisions by Matt Pocock includes its own MIT notice.
+Apache-2.0 specialist texts retain author metadata. See Apache-2.0.txt.
+OSINT Investigation, derived upstream from shoyann/RZK-The-Hunter, lists CC BY-SA 4.0.
+Only a source pointer and defensive substitute are provided, no article body.
+Taste toolkit scripts have the same upstream MIT text (ECC-MIT.txt). They are not installed.
+Host-specific duplicates are linked where applicable. Modified user agent contents,
+untracked files and MCP environment variables are not imported.

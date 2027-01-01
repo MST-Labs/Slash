@@ -1,0 +1,129 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostModelSwitch": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "^slash-critic$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "^slash-critic$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"@@PYTHON@@\" -I -B \"@@PACKAGE@@/slash-runtime/dispatch.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}
