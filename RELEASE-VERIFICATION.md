@@ -20,3 +20,10 @@ The repository intentionally excludes previous experiments, private receipts, us
 Privacy scan found no actual personal paths in the source; four Windows path examples in ECC references are upstream illustrative placeholders, not user data. The local variant comparison and benchmark receipts are excluded.
 
 Passing tests are evidence for their covered behavior, not a promise of perfect software. Run the documented checks and test a new disposable project before adopting the agent for important work.
+
+## Claude plugin upload edition (3.0.1-plugin-preview)
+
+- Claude Code 2.1.358 `plugin validate --strict --json`: success, zero manifest errors, zero warnings, zero directory findings. Detected two scoped agents, six skills, seven commands, eleven hooks, no MCP servers or monitors.
+- Local Windows: all original 62 tests passed and all 18 plugin tests passed, including every local menu page, scoped reviewer reservation/async handback with synthetic host receipts, denied cross-project access, denied owner flags, existing-install preservation, unapproved Academy refusal, immutable configured scope and corrupted archive detection.
+- Final archive: 56 entries including root `.claude-plugin/plugin.json`; ZIP integrity and every runtime manifest hash checked. No personal identifiers found. Existing global Claude settings unchanged. No model or account-side upload request made.
+- This is a native Windows plugin preview. The actual Claude account upload and new real-model plugin session have not yet been exercised. Plugin launcher failure is intentionally nonblocking for ordinary Claude; the selected engineer must refuse engineering until actual readiness evidence is received. Existing standalone Slash users keep their current runtime.

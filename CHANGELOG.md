@@ -1,5 +1,12 @@
 # Changelog
 
+## 3.0.1-plugin-preview - direct Claude upload
+
+- Added deterministic plugin packaging with a root manifest, icon, scoped engineer/critic, six skills, seven commands and eleven hooks.
+- Reuses the canonical runtime; uses independent local configuration/data and refuses coexistence with an active standalone engine rather than writing global settings.
+- Added 18 offline plugin checks, including real subprocess menu routing, synthetic native reviewer receipt, archive hashes, cross-project and owner-only guards, and existing-install refusal.
+
+
 ## 3.0.1-preview — first portable public candidate
 
 - Replaced machine-specific configuration with an explicit projects directory, native interpreter path and generated installation metadata.

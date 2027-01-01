@@ -38,6 +38,11 @@ Deliver verified result → retain eligible project lesson
 
 No additional API key, paid connector, package manager or PowerShell launcher is required for Slash's normal runtime. Claude Code model usage still counts toward your own account. Slash will not pay for or enable additional credits.
 
+## Choose the installation format
+
+- **Claude Customize > Plugins > Upload plugin:** download [Slash-3.0.1-Claude-Plugin.zip](https://github.com/MST-Labs/Slash/releases/download/v3.0.1-plugin-preview/Slash-3.0.1-Claude-Plugin.zip), without extracting. This is a true plugin archive with a root manifest. Read [the plugin setup guide](PLUGIN-README.md). Local Windows Claude Code needs Python 3.13 and an explicitly configured Projects folder; Chat/Cowork remain guide-only. An existing standalone Slash stays active and is not migrated.
+- **Standalone Windows installation:** download the [verified installer ZIP](https://github.com/MST-Labs/Slash/releases/tag/v3.0.1-preview.1) and follow the instructions below. Do not upload that ZIP to Claude's plugin page.
+
 ## Installation (Windows, fresh install only)
 
 1. Download this repository from GitHub using **Code → Download ZIP** and extract it, or clone it with Git. Do not run a downloaded script until you have reviewed the source and confirmed its provenance.

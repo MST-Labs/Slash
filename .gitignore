@@ -14,3 +14,6 @@ lookup.json
 *.zip
 install-receipt/
 private/
+
+build/
+Slash-*.sha256.txt
